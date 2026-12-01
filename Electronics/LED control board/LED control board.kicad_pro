@@ -238,7 +238,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "2.1"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -652,7 +652,7 @@
   "sheets": [
     [
       "6c2cab8f-ca4c-4d84-8bf9-4c13ce2a898b",
-      "Root"
+      "LED control board"
     ]
   ],
   "text_variables": {},
