@@ -1,0 +1,40 @@
+Mouser Part Number,Manufacturer Part Number,Manufacturer,Quantity,Designator,Description,Package / Footprint,Board
+511-STM32L433CCT6,STM32L433CCT6,STMicroelectronics,2,"DAQ:U1, LED:U1",ARM Cortex-M4F MCU 80MHz 256KB Flash 64KB RAM 12-bit ADC Dual 12-bit DAC,LQFP-48 (7x7mm P0.5mm),"DAQ, LED"
+579-BM78SPPS5MC2-002,BM78SPPS5MC2-0002AA,Microchip Technology,1,DAQ:U2,Bluetooth 4.2 Dual-Mode (Classic SPP + BLE) Module w/ Chip Antenna,RF_Module:BM78SPPS5xC2,DAQ
+595-TPS73633DBVT,TPS73633DBVT,Texas Instruments,1,DAQ:U3,3.3V 400mA Ultra-Low-Noise Low-Dropout Linear Regulator,SOT-23-5 (DBV5),DAQ
+595-OPA2380AIDGKR,OPA2380AIDGKR,Texas Instruments,2,"SENSOR:U1, SENSOR:U2",Dual 90MHz Precision Transimpedance Op-Amp (Photodiode TIA),VSSOP-8 (DGK8),Sensor Array
+595-OPA2377AID,OPA2377AID,Texas Instruments,1,SENSOR:U5,Dual Low-Noise 5.5MHz CMOS Op-Amp (LED Voltage Follower),SOIC-8 (D8),Sensor Array
+782-VBPW34S,VBPW34S,Vishay Semiconductors,4,"SENSOR:LED2, LED3, LED4, LED5",Silicon PIN Photodiode 430-1100nm SMD,SMD VBPW34S,Sensor Array
+710-15412085A3060,15412085A3060,Wurth Elektronik,1,SENSOR:D1,850nm Infrared LED Emitter 1206 SMD,1206 (3216 Metric),Sensor Array
+193-MTSM0074-843-IR,MTSM0074-843-IR,Marktech Optoelectronics,1,SENSOR:D2,740nm Near-Infrared LED Emitter 1206 SMD,1206 (3216 Metric),Sensor Array
+815-ABM8-16-B2-T,ABM8-16.000MHZ-B2-T,Abracon,2,"DAQ:Y1, LED:Y1",16.000 MHz Crystal 18pF 20ppm 4-Pin SMD,SMD 3225 (3.2x2.5mm),DAQ & LED
+81-BLM11A601S,BLM18AG601SN1D,Murata Electronics,2,"DAQ:FB1, LED:FB1",Ferrite Bead 600 Ohm @ 100MHz 500mA,0603 (1608 Metric),DAQ & LED
+538-200528-0100,200528-0100,Molex,2,"DAQ:J1, LED:J1",10-Pos 1.00mm Pitch Horizontal Right-Angle Bottom-Contact FFC Connector,Molex 200528-0100 SMD,DAQ & LED
+640-FFC3B07-06-T,FFC3B07-06-T,GCT,4,"DAQ:J2, LED:J2, SENSOR:J5, SENSOR:J6",6-Pos 1.00mm Pitch Horizontal Right-Angle Bottom-Contact FFC Connector,GCT FFC3B07-06-T SMD,"DAQ, LED, Sensor"
+538-15267-0251,15267-0251,Molex,1,CABLE:10P,10-Pos 1.00mm Pitch Type-A (Same-Side) FFC Cable 102mm (4 inch),FFC Cable 10p 1.0mm,DAQ <-> LED
+538-15267-0207,15267-0207,Molex,2,"CABLE:6P_A, CABLE:6P_B",6-Pos 1.00mm Pitch Type-A (Same-Side) FFC Cable 102mm (4 inch),FFC Cable 6p 1.0mm,DAQ/LED <-> Sensor
+612-TL3342F160,TL3342F160QG,E-Switch,2,"DAQ:SW1, LED:SW1",SPST Tactile Reset Switch SMD,SW_SPST_TL3342 SMD,DAQ & LED
+611-PCM12SMTR,PCM12SMTR,C&K,1,DAQ:SW2,SPDT Ultra-Miniature Slide Power Switch SMD,SW_SPDT_PCM12 SMD,DAQ
+306-S2BPHKSLFSNPP,S2B-PH-K-S(LF)(SN),JST Sales America,1,DAQ:J4,JST-PH 2-Pin 2.00mm Right-Angle THT Battery Connector (Pin1=VBAT+ Pin2=GND-),JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal,DAQ
+710-61304011121,61304011121,Wurth Elektronik,1,"DAQ:J3,J5; LED:J3; SENSOR:J7,J8",40-Pin Breakaway 2.54mm Male Header Strip (cut to 2x6p + 1x4p + 2x2p = 20 pins),PinHeader 2.54mm THT,"DAQ, LED, Sensor"
+710-150060GS75000,150060GS75000,Wurth Elektronik,2,"DAQ:LED1, LED:LED1",Green Status Indicator LED 0603 SMD,0603 (1608 Metric),DAQ & LED
+710-150060BS75000,150060BS75000,Wurth Elektronik,1,DAQ:LED2,Blue Bluetooth Status Indicator LED 0603 SMD,0603 (1608 Metric),DAQ
+603-RC0603FR-07100RL,RC0603FR-07100RL,Yageo,2,"LED:R3, LED:R4",Resistor 100 Ohm 1% 1/10W 0603,0603 (1608 Metric),LED
+603-RC0603FR-071KL,RC0603FR-071KL,Yageo,3,"DAQ:R5, DAQ:R14, LED:R5",Resistor 1 kOhm 1% 1/10W 0603,0603 (1608 Metric),DAQ & LED
+603-RC0603FR-074K7L,RC0603FR-074K7L,Yageo,2,"DAQ:R7, DAQ:R8",Resistor 4.7 kOhm 1% 1/10W 0603 (I2C Pull-ups),0603 (1608 Metric),DAQ
+603-RC0603FR-0710KL,RC0603FR-0710KL,Yageo,10,"DAQ:R1,R2,R6,R9-R13; LED:R1,R2",Resistor 10 kOhm 1% 1/10W 0603,0603 (1608 Metric),DAQ & LED
+603-RC0603FR-07100KL,RC0603FR-07100KL,Yageo,2,"DAQ:R3, DAQ:R4",Resistor 100 kOhm 1% 1/10W 0603 (VBAT Voltage Divider),0603 (1608 Metric),DAQ
+603-RC0402FR-07200RL,RC0402FR-07200RL,Yageo,2,"SENSOR:R5, SENSOR:R6",Resistor 200 Ohm 1% 1/16W 0402 (NIR LED Current Limiting),0402 (1005 Metric),Sensor Array
+603-RC0603FR-071ML,RC0603FR-071ML,Yageo,1,SENSOR:R3,Resistor 1 MOhm 1% 1/10W 0603 (TIA D1 5mm),0603 (1608 Metric),Sensor Array
+603-RC0603FR-075M1L,RC0603FR-075M1L,Yageo,1,SENSOR:R2,Resistor 5.1 MOhm 1% 1/10W 0603 (TIA D2 10mm),0603 (1608 Metric),Sensor Array
+660-RK73B1JTTD206J,RK73B1JTTD206J,KOA Speer,1,SENSOR:R4,Resistor 20 MOhm 5% 1/10W 0603 (TIA D3),0603 (1608 Metric),Sensor Array
+708-HMC0603JT50M0,HMC0603JT50M0,Stackpole Electronics,1,SENSOR:R7,Resistor 50 MOhm 5% 1/10W 0603 High-Value (TIA D4),0603 (1608 Metric),Sensor Array
+81-GRM1555C1H180JA1D,GRM1555C1H180JA01D,Murata Electronics,4,"SENSOR:C2, C3, C4, C5",Capacitor 18 pF 50V 5% C0G/NP0 0402 (TIA Feedback),0402 (1005 Metric),Sensor Array
+81-GRM1885C1H180JA1D,GRM1885C1H180JA01D,Murata Electronics,4,"DAQ:C8, C9; LED:C8, C9",Capacitor 18 pF 50V 5% C0G/NP0 0603 (HSE Crystal Load),0603 (1608 Metric),DAQ & LED
+81-GRM1885C1H101JA1D,GRM1885C1H101JA01D,Murata Electronics,2,"LED:C11, LED:C12",Capacitor 100 pF 50V 5% C0G/NP0 0603 (DAC RF Filter),0603 (1608 Metric),LED
+81-GRM188R71C104KA1D,GRM188R71C104KA01D,Murata Electronics,17,"DAQ:C1-C4,C7,C10-C12,C15; LED:C1-C4,C7,C10; SENSOR:C1,C6",Capacitor 100 nF (0.1uF) 16V X7R 0603 (Decoupling incl. Sensor Array upgrade),0603 (1608 Metric),"DAQ, LED, Sensor"
+81-GRM188R61C105KA93,GRM188R61C105KA93D,Murata Electronics,4,"DAQ:C6, C14, C16; LED:C6",Capacitor 1 uF 16V X5R 0603 (VDDA & LDO),0603 (1608 Metric),DAQ & LED
+81-GRM188R61A475KE15,GRM188R61A475KE15D,Murata Electronics,2,"DAQ:C5, LED:C5",Capacitor 4.7 uF 10V X5R 0603 (MCU Bulk Decoupling),0603 (1608 Metric),DAQ & LED
+81-GRM188R61A106ME69,GRM188R61A106ME69D,Murata Electronics,2,"DAQ:C13, DAQ:C17",Capacitor 10 uF 10V X5R 0603 (LDO & BM78 Bulk),0603 (1608 Metric),DAQ
+485-4410,4410,Adafruit,1,MOD:CHARGER,Adafruit Micro-Lipo USB Type-C LiPo Battery Charger Module (Off-the-shelf),Module (plugs to DAQ:J4),Power
+485-1578,1578,Adafruit,1,MOD:BATTERY,Lithium Ion Polymer Battery 3.7V 500mAh w/ JST-PH & Protection PCM,LiPo 3.7V 500mAh (JST-PH),Power

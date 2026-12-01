@@ -63,7 +63,7 @@
     "ssh_key": ""
   },
   "meta": {
-    "filename": "P1.kicad_prl",
+    "filename": "LED control board.kicad_prl",
     "version": 5
   },
   "net_inspector_panel": {

@@ -1,0 +1,7 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "FFC2A32-10-T") (type "KiCad") (uri "${KIPRJMOD}/../Symbol/FFC2A32-10-T.kicad_sym") (options "") (descr "10-pin FFC"))
+	(lib (name "FFC3B07-06-T") (type "KiCad") (uri "${KIPRJMOD}/../Symbol/FFC3B07-06-T.kicad_sym") (options "") (descr "6-pin FFC"))
+	(lib (name "TPS73630DBVT") (type "KiCad") (uri "${KIPRJMOD}/../Symbol/TPS73630DBVT.kicad_sym") (options "") (descr "LDO"))
+	(lib (name "RN42-IRM") (type "KiCad") (uri "${KIPRJMOD}/../Symbol/RN42-IRM.kicad_sym") (options "") (descr "RN42 Bluetooth"))
+)
